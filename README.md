@@ -64,7 +64,7 @@ CREATE TABLE IF NOT EXISTS tasks (
 ```env
 DB_HOST=localhost
 DB_USER=root
-DB_PASSWORD=muqeet
+DB_PASSWORD=your_mysql_password
 DB_NAME=taskdb
 PORT=5000
 ```
