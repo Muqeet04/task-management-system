@@ -4,6 +4,14 @@ A full-stack task management app built with React, Node.js, Express, MySQL, and 
 
 ---
 
+## Dashboard preview
+
+![TaskFlow dashboard showing three example tasks and a completion summary](docs/taskflow-dashboard.png)
+
+TaskFlow’s React interface with sample data.
+
+---
+
 ## Features
 
 - **Floating task creator** — a two-step FAB that pops up from the bottom-right corner
